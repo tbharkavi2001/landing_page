@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Appglide </title>
+  <meta name="description" content="appglide — partner to SaaS startups and tech companies. Customer support & data enrichment." />
+
+  <style>
+    :root{
+      --primaryBlue: #1e90ff;
+      --lilac: #b99cff;
+      --sunny: #ffd54f;
+      --bg: #f7f9fc;
+      --text: #12202b;
+      --muted: #586777;
+      --radius: 14px;
+      --max-width: 1100px;
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+    body{
+      background: linear-gradient(180deg, #fbfdff 0%, var(--bg) 100%);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      line-height:1.45;
+      padding:36px 18px;
+      display:flex;
+      justify-content:center;
+    }
+
+    .container{
+      width:100%;
+      max-width:var(--max-width);
+    }
+
+    header{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:16px;
+      margin-bottom:28px;
+    }
+
+    .brand{
+      display:flex;
+      gap:12px;
+      align-items:center;
+      text-decoration:none;
+      color:var(--text);
+    }
+    .logo{
+      width:56px;
+      height:56px;
+      border-radius:12px;
+      background: linear-gradient(135deg,var(--primaryBlue),var(--lilac));
+      display:grid;
+      place-items:center;
+      color:white;
+      font-weight:700;
+      box-shadow: 0 6px 20px rgba(30,144,255,0.12);
+      flex-shrink:0;
+    }
+    .brand h1{font-size:18px;letter-spacing:0.2px}
+    .brand p{font-size:12px;color:var(--muted);margin-top:2px}
+
+    nav{display:flex;gap:18px;align-items:center}
+    nav a{
+      color:var(--muted);
+      text-decoration:none;
+      font-size:14px;
+      padding:8px 12px;
+      border-radius:10px;
+    }
+    nav a.cta{
+      background:linear-gradient(90deg,var(--primaryBlue),var(--lilac));
+      color:white;
+      box-shadow:0 6px 18px rgba(153,112,255,0.12);
+    }
+
+    .hero{
+      background:linear-gradient(120deg, rgba(30,144,255,0.07), rgba(185,156,255,0.05));
+      padding:36px;
+      border-radius:var(--radius);
+      display:grid;
+      grid-template-columns: 1fr 420px;
+      gap:28px;
+      align-items:center;
+    }
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr; text-align:center}
+      nav{display:none}
+      header{flex-direction:column; align-items:flex-start; gap:12px}
+      .brand p{display:none}
+    }
+
+    .hero-left h2{
+      font-size:32px;
+      margin-bottom:12px;
+    }
+    .hero-left p.lead{
+      color:var(--muted);
+      margin-bottom:20px;
+    }
+    .features{
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+    }
+    .chip{
+      background:white;
+      border-radius:12px;
+      padding:10px 12px;
+      box-shadow:0 6px 18px rgba(18,32,43,0.04);
+      display:flex;
+      gap:10px;
+      align-items:center;
+      min-width:160px;
+      font-size:14px;
+    }
+    .chip svg{width:20px;height:20px;opacity:0.95}
+
+    .cta-row{margin-top:20px;display:flex;gap:12px;flex-wrap:wrap}
+    .btn{
+      padding:12px 18px;border-radius:12px;border:0;cursor:pointer;font-weight:600;
+    }
+    .btn-primary{
+      background:linear-gradient(90deg,var(--primaryBlue),var(--lilac));
+      color:white;
+      box-shadow:0 8px 28px rgba(30,144,255,0.12);
+    }
+    .btn-outline{
+      background:transparent;border:1px solid rgba(18,32,43,0.08);
+      color:var(--text);
+    }
+
+    .card{
+      background:linear-gradient(180deg,rgba(255,213,79,0.06), rgba(185,156,255,0.03));
+      border-radius:12px;
+      padding:18px;
+      text-align:center;
+      box-shadow: 0 10px 30px rgba(88,103,119,0.04);
+    }
+    .illustration{
+      margin:12px 0 6px;
+      height:140px;
+      display:grid;
+      place-items:center;
+    }
+
+    .partners{
+      margin-top:20px;
+      display:flex;
+      gap:12px;
+      align-items:center;
+      justify-content:flex-start;
+      flex-wrap:wrap;
+    }
+    .partner-pill{
+      background:white;padding:10px 14px;border-radius:10px;box-shadow:0 6px 18px rgba(18,32,43,0.03);
+      font-size:13px;color:var(--muted)
+    }
+
+    footer{
+      margin-top:18px;
+      text-align:center;
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    .muted{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="#">
+        <div class="logo">AG</div>
+        <div>
+          <h1>Appglide</h1>
+          <p>Partnering with SaaS & tech</p>
+        </div>
+      </a>
+
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#partners">Partners</a>
+        <a href="#contact" class="cta">Get a Demo</a>
+      </nav>
+    </header>
+
+    <main class="hero" role="main">
+      <div class="hero-left">
+        <h2>Support & data enrichment for growing SaaS teams</h2>
+        <p class="lead">Appglide partners with SaaS startups and tech companies to deliver human-first customer support and clean, actionable data enrichment — fast.</p>
+
+        <div class="features" id="services">
+          <div class="chip">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2C7.58 2 4 5.58 4 10v4a3 3 0 0 0 3 3h1a1 1 0 0 0 1-1v-5a1 1 0 0 0-1-1H7" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M20 14v-4c0-4.42-3.58-8-8-8" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <div>
+              <div style="font-weight:700">Customer Support</div>
+              <div class="muted" style="font-size:12px">Human & AI-assisted</div>
+            </div>
+          </div>
+
+          <div class="chip">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="12" cy="5" rx="8" ry="3" stroke="currentColor" stroke-width="1.2"/>
+              <path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5" stroke="currentColor" stroke-width="1.2"/>
+            </svg>
+            <div>
+              <div style="font-weight:700">Data Enrichment</div>
+              <div class="muted" style="font-size:12px">Clean, unified customer data</div>
+            </div>
+          </div>
+
+          <div class="chip">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M21 15l-6-6-4 4-3-3-5 5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <div>
+              <div style="font-weight:700">SaaS Partnerships</div>
+              <div class="muted" style="font-size:12px">Scale with trusted integrations</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cta-row">
+          <button class="btn btn-primary">Request a Demo</button>
+          <button class="btn btn-outline">Contact Sales</button>
+        </div>
+
+        <div class="partners" id="partners" aria-hidden="false" style="margin-top:18px">
+          <div class="partner-pill">Trusted by startups</div>
+          <div class="partner-pill">Integrates with CRMs</div>
+          <div class="partner-pill">SLA-backed support</div>
+        </div>
+      </div>
+
+      <!-- Removed "Snapshot" section, only illustration remains -->
+      <aside class="card" aria-label="illustration">
+        <div class="illustration" role="img" aria-hidden="true">
+          <svg width="220" height="120" viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="g1" x1="0" x2="1">
+                <stop offset="0" stop-color="#1e90ff"/>
+                <stop offset="1" stop-color="#b99cff"/>
+              </linearGradient>
+            </defs>
+            <rect x="6" y="10" rx="12" width="200" height="80" fill="url(#g1)" opacity="0.12"/>
+            <circle cx="40" cy="50" r="18" fill="#ffd54f" opacity="0.95"/>
+            <circle cx="90" cy="40" r="14" fill="#b99cff" opacity="0.95"/>
+            <rect x="120" y="30" rx="8" width="68" height="36" fill="#1e90ff" opacity="0.95"/>
+          </svg>
+        </div>
+      </aside>
+    </main>
+
+    <footer id="contact">
+      <p>© <strong>appglide</strong> — Partnering with SaaS startups & tech companies • <span class="muted">support@appglide.example</span></p>
+    </footer>
+  </div>
+</body>
+</html>
